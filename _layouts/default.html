@@ -22,7 +22,6 @@ a { color: var(--accent); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 h1 { font-size: clamp(2rem, 7vw, 2.75rem); line-height: 1.15; letter-spacing: -.02em; }
-.mark { width: 5.5rem; margin: 0 0 1rem -.2rem; fill: var(--accent); display: block; }
 dl { display: grid; gap: 1rem; margin-top: 2rem; }
 dt { font-size: 1.25rem; font-weight: 700; line-height: 1.2; color: var(--accent); }
 dd { font-size: .925rem; line-height: 1.45; color: var(--muted); margin-top: .2rem; }
@@ -40,8 +39,6 @@ main ul + h2, main p + h2 { margin-top: 2rem; }
 /* An italic line under a job or degree is its date and place */
 h3 + p > em:first-child { font-style: normal; font-size: .925rem; color: var(--muted); }
 @media (min-width: 34rem) {
-  header { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: center; gap: 1.5rem; }
-  .mark { width: 10rem; flex: none; margin: 0; }
   dl { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 }
 @media screen and (min-width: 42rem) {
@@ -56,7 +53,6 @@ h3 + p > em:first-child { font-style: normal; font-size: .925rem; color: var(--m
   body { max-width: none; padding: 0; font-size: 10.5pt; line-height: 1.4; }
   li + li { margin-top: .15rem; }
   h1 { font-size: 26pt; }
-  .mark { width: 6.5rem; }
   dl { margin-top: 1rem; }
   dt { font-size: 14pt; }
   h2 { padding: .7rem 0 .3rem; }
@@ -69,8 +65,6 @@ h3 + p > em:first-child { font-style: normal; font-size: .925rem; color: var(--m
 </head>
 <body>
 <header>
-  <svg class="mark" viewBox="-54 -54 108 108" aria-hidden="true"><path opacity=".16" d="M-50.2 -15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-50.2 -5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-50.2 5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-50.2 15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-41.2 -31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-41.2 -20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-41.2 -10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-41.2 0l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-41.2 10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-41.2 20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-41.2 31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 -36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 -26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 -15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 -5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-32.2 36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 -41.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 -31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 -20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 -10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 0l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-23.2 41.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 -46.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 -36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 -26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 -15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 -5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 46.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 -41.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 -31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 -20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 -10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 41.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 -46.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 -36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 -26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 -15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 46.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 -41.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 -31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 -20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 41.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 -36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 -26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 -15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 -5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 26l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM21.8 36.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM30.8 -31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM30.8 -20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM30.8 -10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM30.8 0l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM30.8 10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM30.8 20.8l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM30.8 31.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM39.8 -15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM39.8 -5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM39.8 5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM39.8 15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2z"/><path opacity=".55" d="M-14.2 5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-14.2 15.6l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM-5.2 0l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 -10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM12.8 0l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2z"/><path opacity="1" d="M-5.2 10.4l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 -5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2zM3.8 5.2l2.6-4.5h5.2l2.6 4.5-2.6 4.5h-5.2z"/></svg>
-  <div>
   <h1>{{ page.title | escape }}</h1>
   <p class="role">{{ page.role | escape }}</p>
   {% if page.tagline %}<p class="tagline">{{ page.tagline | escape }}</p>{% endif %}
@@ -79,7 +73,6 @@ h3 + p > em:first-child { font-style: normal; font-size: .925rem; color: var(--m
     {% for link in page.links %}<a href="{{ link[1] }}">{{ link[0] }}</a>
     {% endfor %}
   </nav>
-  </div>
 </header>
 {% if page.highlights %}<dl>
   {% for item in page.highlights %}<div><dt>{{ item[0] | escape }}</dt><dd>{{ item[1] | escape }}</dd></div>
