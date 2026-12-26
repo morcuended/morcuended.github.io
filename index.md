@@ -1,21 +1,21 @@
 ---
 layout: default
 title: Daniel Morcuende
-role: Software Engineer for Development, QA & AIV
+role: Software Developer & AIV Lead for the Science User Support System of CTAO
 tagline: PhD in Astrophysics · Berlin, Germany
 links:
   GitHub: https://github.com/morcuended
   LinkedIn: https://www.linkedin.com/in/daniel-morcuende-1160bb2b2/
   ORCID: https://orcid.org/0000-0001-9400-0922
 highlights:
-  AIV lead: assessing whether software from several teams is ready to integrate and release
+  AIV lead: assembly, integration and verification, assessing whether software from several teams is ready to integrate and release
   Test automation: user interface and performance tests for integration and verification
-  Kubernetes, GitOps: k8s deployments with Helm and Flux, with observability
+  Kubernetes, GitOps: deployments with Helm and Flux, with observability
 ---
 
 ## Profile
 
-Software developer working across development, quality assurance, and assembly, integration and verification (AIV) in the Science User Support System of the Cherenkov Telescope Array Observatory (CTAO). This system gives scientists access to the observatory’s data: I own its integration tests, requirements verification and staging deployments. Before that I pursued a PhD in Astrophysics, during which I spent several years developing data pipelines and Python analysis software during the commissioning of the LST-1 telescope of CTAO.
+Software developer working across development, quality assurance, and assembly, integration and verification (AIV) in the Science User Support System of the Cherenkov Telescope Array Observatory (CTAO). This system gives scientists access to the observatory’s data: I own its integration tests, requirements verification and staging deployments. Before that I was a postdoctoral researcher at IAA-CSIC, where I was a core developer of Gammapy, and completed a PhD in Astrophysics, developing data pipelines and Python analysis software during the commissioning of CTAO’s LST-1 telescope.
 
 ## Experience
 
@@ -55,14 +55,14 @@ I work on the Science User Support System (SUSS), the software scientists will u
 
 ## Open source and selected publications
 
-65 refereed articles, h-index 30 (Scopus, July 2026).
-
 - **[LSTOSA](https://lstosa.readthedocs.io/en/main/)**, lead developer: on-site data processing pipeline for LST-1.
 - **[lstchain](https://github.com/cta-observatory/cta-lstchain)**, one of the core developers and maintainers: analysis library for LST-1.
-- **Gammapy**, core developer and co-author of “Gammapy: A Python package for gamma-ray astronomy”, Astronomy & Astrophysics 678 (2023).
-- **[Performance of the Large-Sized Telescope prototype](https://ar5iv.labs.arxiv.org/html/2309.11315)**, lead author, International Cosmic Ray Conference, Japan (2023).
-- **[Long-term multi-wavelength study of 1ES 0647+250](https://doi.org/10.1051/0004-6361/202244477)**, Astronomy & Astrophysics 670 (2023): gamma-ray data analysis, distance estimate and drafting.
-- **[Detection of the distant quasar OP 313 with the first Large-Sized Telescope of CTAO](https://arxiv.org/abs/2605.26681)**, co-author, arXiv:2605.26681 (2026): the most distant blazar detected at very high energies at the time of its discovery (z = 0.997).
+- **[Gammapy](https://gammapy.org)**, core developer and co-author of its two reference papers:
+  - [Gammapy v2.0: An upgrade of the Python package for gamma-ray astronomy](https://doi.org/10.1051/0004-6361/202662000), Astronomy & Astrophysics (2026).
+  - [Gammapy: A Python package for gamma-ray astronomy](https://doi.org/10.1051/0004-6361/202346488), Astronomy & Astrophysics 678, A157 (2023).
+- **[Observations of the Crab Nebula and Pulsar with the Large-sized Telescope Prototype of the Cherenkov Telescope Array](https://doi.org/10.3847/1538-4357/ace89d)**, co-author, The Astrophysical Journal 956, 80 (2023): the LST-1 performance paper.
+- **[Long-term multi-wavelength study of 1ES 0647+250](https://doi.org/10.1051/0004-6361/202244477)**, co-author, Astronomy & Astrophysics 670, A49 (2023): gamma-ray data analysis, distance estimate and drafting.
+- **[Detection of the distant quasar OP 313 with the first Large-Sized Telescope of CTAO](https://doi.org/10.1051/0004-6361/202558646)**, co-author, Astronomy & Astrophysics 712, A91 (2026): the most distant blazar detected at very high energies at the time of its discovery (z = 0.997).
 
 ## Education
 
