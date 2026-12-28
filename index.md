@@ -8,35 +8,35 @@ links:
   LinkedIn: https://www.linkedin.com/in/daniel-morcuende-1160bb2b2/
   ORCID: https://orcid.org/0000-0001-9400-0922
 highlights:
-  AIV lead: assembly, integration and verification, assessing whether software from several teams is ready to integrate and release
-  Test automation: user interface and performance tests for integration and verification
+  AIV lead and QA: assembly, integration and verification, assessing whether software from several teams is ready to integrate and release
   Python development: 5+ years building data pipelines and open-source scientific software
-  Kubernetes, GitOps: deployments with Helm and FluxCD, with observability
+  Test automation: checking that the system meets its requirements and performs under load
+  Kubernetes and GitOps: repeatable, maintainable and production-ready deployments, with observability
 ---
 
 ## Profile
 
-Software developer working across development, quality assurance, and assembly, integration and verification (AIV) in the Science User Support System of the Cherenkov Telescope Array Observatory (CTAO). This system gives scientists access to the observatory’s data: I own its integration tests, requirements verification and staging deployments. Before that I was a postdoctoral researcher at IAA-CSIC, where I was a core developer of Gammapy, and completed a PhD in Astrophysics at UCM, developing the next-day data analysis pipelines for the commissioning of CTAO’s LST-1 telescope.
+I lead the integration, verification and deployment of the Science User Support System (SUSS) of the Cherenkov Telescope Array Observatory (CTAO), the software scientists will use to propose observations and to access data and analysis tools. I own its integration tests, requirements verification and deployments, and define how software from several teams is tested and released.
+
+I come from the scientific side of the same project. During my PhD in Astrophysics I led development of the next-day data processing pipeline for LST-1, CTAO’s first Large-Sized Telescope, and evaluated the telescope’s performance. As a postdoctoral researcher I was a core developer of Gammapy, the open-source Python library behind CTAO’s science analysis tools.
 
 ## Experience
 
 ### Software Developer, AIV lead
 *Cherenkov Telescope Array Observatory (CTAO), Berlin area · March 2025 – present*
 
-I work on the Science User Support System (SUSS), the software scientists will use to propose observations and to access data and analysis tools.
-
 - **Integration and release:** lead AIV, assessing whether software contributed by different teams is ready to integrate and release. Wrote the SUSS AIV and release procedure.
 - **Testing and QA:** own the integration tests and the verification of requirements, including automated browser tests (Playwright) and load tests (k6). Own the SUSS QA plan.
-- **Platform and CI/CD:** own CI/CD and staging deployments on Kubernetes following GitOps practices for a multi-service stack, and set up its observability. Wrote the SUSS deployment strategy.
+- **Platform and CI/CD:** own CI/CD and deployments on Kubernetes following GitOps practices for a multi-service stack, and set up its observability. Wrote the SUSS deployment strategy.
 - **Development:** automate AIV and release workflows, and review and integrate software from in-kind contributor teams. Wrote the SUSS development life cycle and software standards.
 - **Operations:** prepare the system for operations by writing the operations plan and service requests.
 
 ### Postdoctoral Researcher, Scientific Software
 *Instituto de Astrofísica de Andalucía (IAA-CSIC), Granada, Spain · 2023 – 2025*
 
-- Maintained and extended the Python analysis software of LST-1, the first Large-Sized Telescope built for CTAO, including CI/CD pipelines.
-- Core developer of Gammapy, the open-source Python gamma-ray analysis library which is the basis of CTAO’s science analysis tools. I was responsible for its CI/CD infrastructure.
-- Coordinated 10+ people running the fast offline analysis of LST-1 data.
+- Core developer of the analysis software of LST-1, the first Large-Sized Telescope built for CTAO.
+- Core developer of Gammapy, the open-source Python gamma-ray analysis library, basis of CTAO’s science analysis tools. I was responsible for its CI/CD infrastructure.
+- Coordinated 12+ people running the fast offline analysis of LST-1 data.
 - Maintainer of the analysis pipeline (*iop4*) of monitoring programs with optical telescopes.
 
 ### Doctoral Researcher
