@@ -5,6 +5,7 @@ role: Software Developer & AIV Lead for the Science User Support System of CTAO
 tagline: PhD in Astrophysics · Berlin, Germany
 links:
   GitHub: https://github.com/morcuended
+  CTAO GitLab: https://gitlab.cta-observatory.org/dmorcuende
   LinkedIn: https://www.linkedin.com/in/daniel-morcuende-1160bb2b2/
   ORCID: https://orcid.org/0000-0001-9400-0922
 highlights:
@@ -23,7 +24,7 @@ I come from the scientific side of the same project. During my PhD in Astrophysi
 ## Experience
 
 ### Software Developer, AIV lead
-*Cherenkov Telescope Array Observatory (CTAO), Berlin area · March 2025 – present*
+*Cherenkov Telescope Array Observatory, Berlin area · Mar 2025 – present*
 
 - **Integration and release:** lead AIV, assessing whether software contributed by different teams is ready to integrate and release. Wrote the SUSS AIV and release procedure.
 - **Testing and QA:** own the integration tests and the verification of requirements, including automated browser tests (Playwright) and load tests (k6). Own the SUSS QA plan.
@@ -34,17 +35,15 @@ I come from the scientific side of the same project. During my PhD in Astrophysi
 ### Postdoctoral Researcher, Scientific Software
 *Instituto de Astrofísica de Andalucía (IAA-CSIC), Granada, Spain · 2023 – 2025*
 
-- Core developer of the analysis software of LST-1, the first Large-Sized Telescope built for CTAO.
-- Core developer of Gammapy, the open-source Python gamma-ray analysis library, basis of CTAO’s science analysis tools. I was responsible for its CI/CD infrastructure.
+- Core developer of Gammapy, responsible for its CI/CD infrastructure.
+- Continued as a core developer of lstchain, work I began during my PhD.
 - Coordinated 12+ people running the fast offline analysis of LST-1 data.
-- Maintainer of the analysis pipeline (*iop4*) of monitoring programs with optical telescopes.
 
 ### Doctoral Researcher
 *Universidad Complutense de Madrid, Spain · 2018 – 2023*
 
-- Lead developer of *lstosa*, the pipeline that orchestrated next-day data reduction for LST-1 during commissioning, on a telescope recording about 3 TB per hour. Automated the processing chain on the on-site computing cluster with a workload management system (SLURM), including data-quality checks and provenance tracking for reproducible results.
-- Science performance study of LST-1 telescope during its commissioning phase and analysis of its first astrophysical data.
-- Core developer of *lstchain*, the LST-1 telescope’s analysis library.
+- Led development of lstosa for a telescope recording about 3 TB per hour, automating the processing chain on the on-site computing cluster (SLURM) with data-quality checks and provenance tracking for reproducible results.
+- Science performance study of the LST-1 telescope during its commissioning phase and analysis of its first astrophysical data.
 - Member of the Software Board of the MAGIC telescopes, supervising and maintaining on-site data analysis.
 
 ## Skills
@@ -55,15 +54,18 @@ I come from the scientific side of the same project. During my PhD in Astrophysi
 - **Engineering process:** software development life cycle, use cases, requirements, deployment strategy, operations planning
 - **Data and science:** scientific data pipelines, workload management systems, time-series and spectral analysis, Monte Carlo simulation
 
-## Open source and selected publications (corresponding author)
+## Open source
 
-- **[lstosa](https://lstosa.readthedocs.io/en/main/)**, lead developer: on-site data processing pipeline for LST-1.
-- **[lstchain](https://github.com/cta-observatory/cta-lstchain)**, core developer: analysis library for LST-1.
-- **[Gammapy](https://gammapy.org)**, core developer.
-- **[Observations of the Crab Nebula and Pulsar with the Large-sized Telescope Prototype of the Cherenkov Telescope Array](https://doi.org/10.3847/1538-4357/ace89d)**, ApJ 956, 80 (2023).
-- **[Long-term multi-wavelength study of 1ES 0647+250](https://doi.org/10.1051/0004-6361/202244477)**, A&A 670, A49 (2023).
-- **[Detection of the distant quasar OP 313 with the first Large-Sized Telescope of CTAO](https://doi.org/10.1051/0004-6361/202558646)**, A&A 712, A91 (2026).
+- **[lstosa](https://lstosa.readthedocs.io/en/main/)**, lead developer, 2019 – 2023: pipeline for next-day processing of LST-1 data at the telescope site.
+- **[lstchain](https://github.com/cta-observatory/cta-lstchain)**, core developer, 2019 – 2025: analysis library for LST-1 data.
+- **[Gammapy](https://gammapy.org)**, core developer, 2023 – 2025: Python library for gamma-ray data analysis.
 
 ## Education
 
 **PhD in Astrophysics**, Universidad Complutense de Madrid, 2023. [Thesis](https://hdl.handle.net/20.500.14352/103160) on LST-1 science performance, the effect of fluorescence in the imaging Cherenkov technique and multi-wavelength study of blazar emission.
+
+## Selected publications
+
+- **[Observations of the Crab Nebula and Pulsar with the Large-sized Telescope Prototype of the Cherenkov Telescope Array](https://doi.org/10.3847/1538-4357/ace89d)**, ApJ 956, 80 (2023).
+- **[Long-term multi-wavelength study of 1ES 0647+250](https://doi.org/10.1051/0004-6361/202244477)**, A&A 670, A49 (2023).
+- **[Detection of the distant quasar OP 313 with the first Large-Sized Telescope of CTAO](https://doi.org/10.1051/0004-6361/202558646)**, A&A 712, A91 (2026).
