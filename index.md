@@ -26,11 +26,11 @@ I come from the scientific side of the same project. During my PhD in Astrophysi
 ### Software Developer, AIV lead
 *Cherenkov Telescope Array Observatory, Berlin area · Mar 2025 – present*
 
-- **Integration and release:** lead AIV, assessing whether software contributed by different teams is ready to integrate and release. Wrote the SUSS AIV and release procedure.
-- **Testing and QA:** own the integration tests and the verification of requirements, including automated browser tests (Playwright) and load tests (k6). Own the SUSS QA plan.
-- **Platform and CI/CD:** own CI/CD and deployments on Kubernetes following GitOps practices for a multi-service stack, and set up its observability. Wrote the SUSS deployment strategy.
-- **Development:** automate AIV and release workflows, and review and integrate software from in-kind contributor teams. Wrote the SUSS development life cycle and software standards.
-- **Operations:** prepare the system for operations by writing the operations plan and service requests.
+- **Integration and verification:** lead AIV, assessing whether the software of 5 international teams is ready for integration, and integrating and verifying the different components of SUSS.
+- **Team coordination:** established a common way of developing, testing and releasing software across those teams, coordinate their onboarding and guide their development.
+- **Testing and QA:** set up the QA framework followed by the teams, and own integration testing and requirements verification, with automated browser tests (Playwright) and load tests (k6). Work with project scientists to turn analysis use cases into requirements and verification criteria.
+- **Platform and automation:** run CI/CD and Kubernetes deployments following GitOps practices, with observability built in, and automate AIV and release workflows to reduce manual work.
+- **Operations:** lead the move from development to production in the data centres hosting the system. Prepared operations plan.
 
 ### Postdoctoral Researcher, Scientific Software
 *Instituto de Astrofísica de Andalucía (IAA-CSIC), Granada, Spain · 2023 – 2025*
@@ -38,12 +38,16 @@ I come from the scientific side of the same project. During my PhD in Astrophysi
 - Core developer of Gammapy, responsible for its CI/CD infrastructure.
 - Continued as a core developer of lstchain, work I began during my PhD.
 - Coordinated 12+ people running the fast offline analysis of LST-1 data.
+- Exploited LST-1 data scientifically, leading the analysis of OP 313, the most distant blazar detected in very-high-energy gamma rays.
+- Supervised 2 master’s students and 1 intern.
 
 ### Doctoral Researcher
 *Universidad Complutense de Madrid, Spain · 2018 – 2023*
 
 - Led development of lstosa for a telescope recording about 3 TB per hour, automating the processing chain on the on-site computing cluster (SLURM) with data-quality checks and provenance tracking for reproducible results.
 - Science performance study of the LST-1 telescope during its commissioning phase and analysis of its first astrophysical data.
+- Applied Monte Carlo simulation techniques to the reconstruction of gamma-ray data.
+- Contributed to several studies of gamma-ray emitting blazars with data from the MAGIC telescopes.
 - Member of the Software Board of the MAGIC telescopes, supervising and maintaining on-site data analysis.
 
 ## Skills
